@@ -1,52 +1,38 @@
+
 // q1
-
-function displayData() {
-    var name = document.getElementById("userName").value;
-    var email = document.getElementById("userEmail").value;
-    var display = document.getElementById("displayArea");
-
-    display.innerHTML = "<h3>Form Data:</h3><p>Name: " + name + "</p><p>Email: " + email + "</p>";
+function showAlert() {
+    alert("This is an alert message!");
 }
+
+
 
 // q2
-function toggleDetails() {
-    var moreText = document.getElementById("moreText");
-    var btn = document.getElementById("readMoreBtn");
-
-    if (moreText.style.display === "none") {
-        moreText.style.display = "inline";
-        btn.innerHTML = "Read less";
-    } else {
-        moreText.style.display = "none";
-        btn.innerHTML = "Read more";
-    }
+function showMsg() {
+    alert("Thanks for purchasing a phone from us");
 }
+
 
 // q3
-function add() {
-    var name = document.getElementById("sName").value;
-    var cls = document.getElementById("sClass").value;
-    var table = document.getElementById("myTable");
-
-    var row = table.insertRow(); // Nayi row banayi
-
-    // Row ke andar cells (columns) mein data daala
-    row.innerHTML = "<td>" + name + "</td>" +
-        "<td>" + cls + "</td>" +
-        "<td><button onclick='del(this)'>Delete</button> " +
-        "<button onclick='edit(this)'>Edit</button></td>";
+function delRow(btn) {
+    var row = btn.parentNode.parentNode; // Pehle cell phir row tak pahuche
+    row.parentNode.removeChild(row);     // Row ko delete kar diya
 }
 
-function del(btn) {
-    var r = btn.parentNode.parentNode; // Button se row tak pahuche
-    r.parentNode.removeChild(r); // Row delete kar di
+
+// q4
+function changeImg() {
+    document.getElementById("myImg").src = "pic2.jpg";
 }
 
-function edit(btn) {
-    var r = btn.parentNode.parentNode;
-    // Table se data utha kar wapas inputs mein daal diya
-    document.getElementById("sName").value = r.cells[0].innerHTML;
-    document.getElementById("sClass").value = r.cells[1].innerHTML;
+function resetImg() {
+    document.getElementById("myImg").src = "pic1.jpg";
+}
 
-    r.parentNode.removeChild(r); // Purani row delete kar di taake "Update" ho sake
+
+
+// q5
+var count = 0;
+function update(val) {
+    count = count + val;
+    document.getElementById("countValue").innerHTML = count;
 }

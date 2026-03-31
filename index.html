@@ -4,46 +4,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Javascript topic 49 to 52 </title>
+    <title>Javascript topic 43 to 48</title>
 </head>
 
 <body>
 
-    <!-- q1 -->
     <b>question no 1</b>
-    <form id="signupForm">
-        Name: <input type="text" id="userName"><br>
-        Email: <input type="email" id="userEmail"><br>
-        <button type="button" onclick="displayData()">Submit</button>
-    </form>
+    <a href="#" onclick="showAlert()">Click here</a><br>
 
-    <div id="displayArea"></div><br>
 
-    <!-- q2 -->
+
     <b>question no 2</b>
-    <p>
-        Introduction to Computing by Peter Norton
-        <span id="moreText" style="display: none;">
-            This book covers the basics of hardware, software, networking, and the internet. It is an essential guide
-            for IT students to understand how digital systems work.
-        </span>
-    </p>
-    <button id="readMoreBtn" onclick="toggleDetails()">Read more</button><br><br>
 
-    <!-- q3 -->
-     <b>question no 3</b><br>
+    <div style="text-align: center;">
+        <h2>Mobile Phone lookup</h2>
 
-     <input type="text" id="sName" placeholder="Student Name"><br>
-<input type="text" id="sClass" placeholder="Class"><br>
-<button onclick="add()">Add</button><br>
+        <div style="display: inline-block; margin: 10px;">
+            <img src="./assets/iPhone 17 pro max.jfif" width="100" onclick="showMsg()" style="cursor:pointer;"><br>
+            <span>iPhone6Plus.jpg</span>
+        </div>
 
-<table border="1" id="myTable">
-    <tr>
-        <th>Name</th>
-        <th>Class</th>
-        <th>Action</th>
-    </tr>
-</table>
+        <div style="display: inline-block; margin: 10px;">
+            <img src="./assets/Samsung galaxy.jfif" width="100" onclick="showMsg()" style="cursor:pointer;"><br>
+            <span>GalaxyS6EdgePlus.jpg</span>
+        </div>
+
+        <div style="display: inline-block; margin: 10px;">
+            <img src="./assets/Vivo V30e Latest Look.jfif" width="100" onclick="showMsg()" style="cursor:pointer;"><br>
+            <span>V10.jpg</span>
+        </div>
+
+        <div style="display: inline-block; margin: 10px;">
+            <img src="./assets/Huawei Mate 80 Pro.jfif" width="100" onclick="showMsg()" style="cursor:pointer;"><br>
+            <span>HuaweiP8.jpg</span>
+        </div>
+    </div><br>
+
+
+
+    <b>question no 3</b>
+    <table border="1" id="stdTable">
+        <tr>
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>Ali</td>
+            <td>101</td>
+            <td><button onclick="delRow(this)">Delete</button></td>
+        </tr>
+        <tr>
+            <td>Sara</td>
+            <td>102</td>
+            <td><button onclick="delRow(this)">Delete</button></td>
+        </tr>
+        <tr>
+            <td>Mark</td>
+            <td>103</td>
+            <td><button onclick="delRow(this)">Delete</button></td>
+        </tr>
+    </table><br>
+
+
+
+    <b>question no 4</b>
+    <img src="./assets/Samsung Galaxy Fold 7 and Flip 7 leak before___.jfif" id="myImg" width="200" onmouseover="changeImg()" onmouseout="resetImg()"><br>
+
+
+
+    <b>question no 5</b>
+    <h3>Counter: <span id="countValue">0</span></h3>
+    <button onclick="update(1)">Increase</button>
+    <button onclick="update(-1)">Decrease</button>
+
+
+
     <script src="script.js"></script>
 </body>
 
